@@ -1,0 +1,12 @@
+class AddEmployeeLocator:
+    ADMIN = "//a[@href='/web/index.php/admin/viewAdminModule']"
+    ADD = "(//div[@class='orangehrm-header-container']//button)[1]"
+    SELECT_USER_ROLL = "(//div[@class='oxd-select-wrapper']//div)[1]"
+    CLICK_USER_ROLL = "//div[@class='oxd-select-wrapper']//span[text()='Admin']"
+    EMP_NAME = "(//div[@class='oxd-autocomplete-wrapper']//input)[1]"
+    SELECT_STATUS = "(//div[@class='oxd-select-wrapper']//div)[4]"
+    CLICK_STATUS = "//div[@class='oxd-select-wrapper']//span[text()='Enabled']"
+    USERNAME = "(//div[@class='oxd-input-group oxd-input-field-bottom-space']//input)[2]"
+    PASSWORD = "(//div[@class='oxd-input-group oxd-input-field-bottom-space']//input)[3]"
+    CONFIRM_PASS = "(//div//input[@type='password'])[2]"
+    SAVE = "//button[@type='submit']"
